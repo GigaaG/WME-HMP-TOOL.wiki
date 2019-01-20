@@ -1,4 +1,4 @@
-Welcome to the WME-HMP-TOOL wiki!
+## Welcome to the WME-HMP-TOOL wiki!
 
 For installing, please follow the steps below.
 1. Click on `WMEImport.js`
