@@ -12,3 +12,4 @@ All hmp's were obtained from the Rijkswaterstaat database. Not all roads start w
 
 **4. I get this** `Property streetID of Venue with ID -104 references Street with no generated ID for -100` **error.**
 Unfortunately, I have no idea how this error can be remedied. Try to store fewer hmp's at the same time. Sometimes it only works by storing (a part) one by one. If someone has another solution, please let me know.
+Check street and city `none` should help. 
