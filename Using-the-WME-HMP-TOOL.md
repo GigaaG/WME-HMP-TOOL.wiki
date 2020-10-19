@@ -1,9 +1,9 @@
-## Follow the steps below to import the HMP's into the WME.
-### 1. Select the `WME Import` tab
+## Volg onderstaande stappen om de HMPs te importeren in WME.
+### 1. Selecteer de `WME Import` tab
 ![](http://hmps.sjorsluyckx.nl/1.png)
-### 2. Select the road and optional settings you want to download and click the download button
+### 2. Selecteer de weg uit het lijstje en indien gewenst, voeg begin en eind hmp in. 
 ![](http://hmps.sjorsluyckx.nl/2.png)
-### 3. Click on `Volgende (x)` to import a hmp
+### 3. Klik op `Volgende (x)` om een HMP te importeren
 ![](http://hmps.sjorsluyckx.nl/4.png)
-### 4. Check the details in the sidebar. To continue to the next hmp, click the `Volgende (x)` button again
+### 4. Controleer indien nodig de gegevens in de place-informatie. Klik opnieuw op `Volgende (x)` om verder te gaan. 
 ![](http://hmps.sjorsluyckx.nl/5.png)
